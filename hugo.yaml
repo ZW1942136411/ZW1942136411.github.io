@@ -1,0 +1,17 @@
+baseURL: https://YOUR_USERNAME.github.io/
+languageCode: zh-cn
+title: My Site
+theme: minimal
+
+params:
+  description: "AI-powered website"
+
+menu:
+  main:
+    - name: "首页"
+      url: "/"
+      weight: 1
+    - name: "关于"
+      url: "/about/"
+      weight: 2
+
